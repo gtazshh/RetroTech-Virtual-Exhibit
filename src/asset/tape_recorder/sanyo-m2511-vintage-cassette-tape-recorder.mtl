@@ -1,0 +1,55 @@
+# Blender 4.2.17 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl Cuerpo
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Cuerpo_albedo.jpg
+map_Ka Cuerpo_AO.jpg
+map_Bump -bm 1.000000 Cuerpo_normal.png
+map_Ks Cuerpo_metallic.jpg
+
+newmtl Detalles1
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Detalles1_albedo.jpg
+map_Ka Detalles1_AO.jpg
+map_Bump -bm 1.000000 Detalles1_normal.png
+map_Ks Detalles1_metallic.jpg
+
+newmtl Detalles2
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Detalles2_albedo.jpg
+map_Ka Detalles2_AO.jpg
+map_Bump -bm 1.000000 Detalles2_normal.png
+map_d Detalles2_opacity.jpg
+map_Ks SanyoCassettev6_Low_Detalles9_Metallic.png
+
+newmtl Material
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2

@@ -1,0 +1,43 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: g++.exe build all files",
+            "command": "C:\\mingw64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                
+                // 1. Beri tahu letak folder header (GLM dll)
+                "-I${workspaceFolder}/includes",
+                
+                // 2. Compile SEMUA file .cpp dan .c di dalam folder src
+                "${fileDirname}\\*.cpp",
+                "${fileDirname}\\*.c",
+                
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe",
+                
+                // 3. Linker flags wajib untuk OpenGL dan GLFW di Windows
+                "-lglfw3",
+                "-lopengl32",
+                "-lgdi32",
+                "-luser32",
+                "-lgdi32",
+                "-lshell32"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "compiler: C:\\mingw64\\bin\\g++.exe"
+        }
+    ]
+}

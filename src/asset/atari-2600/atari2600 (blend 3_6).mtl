@@ -1,0 +1,72 @@
+# Blender 4.2.17 LTS MTL File: 'atari2600 (blend 3_6).blend'
+# www.blender.org
+
+newmtl cable_and_connector_mat
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd cable_and_connector_mat_BaseColor.jpeg
+map_Ns cable_and_connector_mat_Roughness.jpeg
+map_refl cable_and_connector_mat_Metallic.jpeg
+map_Bump -bm 1.000000 cable_and_connector_mat_Normal.png
+
+newmtl cartridge_mat
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd cartridge_mat_BaseColor.jpeg
+map_Ns cartridge_mat_Roughness.jpeg
+map_refl cartridge_mat_Metallic.jpeg
+map_Bump -bm 1.000000 cartridge_mat_Normal.png
+
+newmtl console_bottom_mat
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd console_bottom_mat_BaseColor.jpeg
+map_Ns console_bottom_mat_Roughness.jpeg
+map_refl console_bottom_mat_Metallic.jpeg
+map_Bump -bm 1.000000 console_bottom_mat_Normal.png
+
+newmtl console_top_mat
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd console_top_mat_BaseColor.jpeg
+map_Ns console_top_mat_Roughness.jpeg
+map_refl console_top_mat_Metallic.jpeg
+map_Bump -bm 1.000000 console_top_mat_Normal.png
+
+newmtl joystick_mat
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd joystick_mat_BaseColor.jpeg
+map_Ns joystick_mat_Roughness.jpeg
+map_refl joystick_mat_Metallic.jpeg
+map_Bump -bm 1.000000 joystick_mat_Normal.png
+
+newmtl plugs_mat
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
